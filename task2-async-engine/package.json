@@ -1,0 +1,16 @@
+{
+  "name": "task2-async-engine",
+  "version": "1.0.0",
+  "description": "Fault-Tolerant Async Data Engine using Promise.allSettled and strict TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/node": "^20.14.10",
+    "ts-node": "^10.9.2"
+  }
+}
